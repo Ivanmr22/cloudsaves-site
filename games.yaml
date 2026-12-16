@@ -1,0 +1,20 @@
+# CloudSaves game list.
+#
+# Games missing from Ludusavi's database and corrections to it. Every
+# CloudSaves app downloads this file once a day; it wins over Ludusavi and the
+# built-in database for the same id. Format: docs/manifest.md in the app's
+# repository. Example:
+#
+# some-game:
+#   name: Some Game
+#   steamAppId: 123456
+#   installDirs: [Some Game]
+#   saves:
+#     - path: <winAppData>/Some Game/Saves
+#       os: windows
+#     - path: <xdgData>/Some Game/Saves
+#       os: linux
+#
+# A file that does not parse is ignored by the app, so check it with
+# `cloudsaves db check games.yaml` before pushing.
+{}
